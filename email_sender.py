@@ -310,16 +310,17 @@ CRITICAL REQUIREMENTS FOR A HIGH-RESPONSE EMAIL:
    - Do NOT introduce yourself by name (just start with achievements or company reference)
    - The signature at bottom already has: name, LinkedIn - so don't repeat
 8. FORMATTING:
-   - Use **bold** (double asterisks) for 1-2 KEY points you want HR to notice
+   - Use **bold** (double asterisks) for 2-3 KEY points you want HR to notice
    - Example: "I've worked with **SailPoint** and **Okta**" or "built **secure authentication systems**"
-   - Do NOT overuse bold - only the most important 1-2 things
+   - Do NOT overuse bold - only the most important 2-3 things
+   - Strictly bold the important keywords without missing.
 9. AVOID AI PATTERNS (very important):
    - NO em-dashes (—) or unusual punctuation
    - NO phrases like "I hope this email finds you well"
    - NO "I am writing to express my interest"
    - NO "I believe I would be a great fit"
    - These scream "AI-generated template" - avoid them!
-10. LENGTH: 100-150 words MAXIMUM
+10. LENGTH: 150-200 words MAXIMUM
 11. NO PLACEHOLDERS: Never use [brackets] or placeholder text
 
 WHAT MAKES HRs RESPOND:
