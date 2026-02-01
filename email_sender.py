@@ -542,7 +542,8 @@ class EmailAutomation:
         """Send email via Gmail SMTP with HTML formatting."""
         try:
             msg = MIMEMultipart()
-            msg['From'] = config.EMAIL_ADDRESS
+            # Show sender name instead of just email address
+            msg['From'] = f"{config.YOUR_NAME} <{config.EMAIL_ADDRESS}>"
             msg['To'] = to_email
             msg['Subject'] = subject
             
